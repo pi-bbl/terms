@@ -1,107 +1,64 @@
-# Privacy Policy for AutoHabits
+# Privacy Policy
 
-**Last Updated: January 22, 2026**
+Effective Date: January 31, 2026
+Last Updated: January 31, 2026
 
-Yingke Ding ("we," "our," or "us") operates the AutoHabits mobile application (the "App"). This Privacy Policy describes how we collect, use, and share information when you use our App.
+AutoHabits (the "App") is provided by Pebbl ("we", "us", "our"). This Privacy Policy explains how we collect, use, and share information when you use the App on iPhone and Apple Watch.
 
 ## Information We Collect
 
-### Information You Provide
+### Information you provide
+- **Account and profile information:** If you sign in with Apple, we receive an Apple-provided user identifier and may receive your name and email address. The App stores your user identifier and display name on your device to manage your session and personalize the experience.
+- **Habit content:** Habits, recipes, triggers, notes, goals, and settings you create.
+- **Chat content:** Messages you send to the in-app AI assistant and related outputs.
 
-- **Account Information**: When you sign in with Apple, we receive your Apple ID user identifier and, if you choose to share it, your name. We do not receive your email address unless you explicitly share it.
+### Device and sensor data (with your permission)
+- **Location data:** Used to trigger location-based habits and send location-based reminders.
+- **Health and activity data:** Used for sedentary detection and activity-based triggers (e.g., steps, stand time, exercise time). When you record actions with Apple Watch, additional workout and sensor data may be captured.
+- **Motion data:** Used for activity detection and motion-based triggers.
+- **Microphone data:** Used for audio trigger detection on Apple Watch. If you record after a trigger, audio files may be saved to your device and shared to your iPhone via Apple Watch connectivity.
+- **Screen Time data:** Family Controls selections (apps, categories, or web domains) and usage thresholds you configure for Screen Time-based habits.
+- **Notifications:** We store notification settings and schedule reminders locally on your device.
 
-- **Habit Data**: Information about habits you create, including titles, descriptions, triggers (time, location, motion patterns), and completion records.
+### App data and diagnostics
+- **Local logs:** The App writes diagnostics and telemetry logs to the device for debugging and reliability.
+- **Files and evidence:** When enabled, recordings and sensor files (e.g., audio or CSV sensor exports) may be stored locally to support action recording.
 
-- **Chat Messages**: When you interact with Pebbl, our AI assistant, your messages and conversation history are collected to provide personalized habit recommendations.
+## How We Use Information
+We use information to:
+- Provide core habit tracking, reminders, and automation features.
+- Trigger habits based on time, location, motion, audio, or Screen Time events.
+- Personalize suggestions and generate habit recipes via the AI assistant.
+- Sync between iPhone and Apple Watch.
+- Improve reliability, debug issues, and maintain security.
 
-- **User Preferences**: Your timezone, locale, display name, and preferred communication tone.
+## Sharing of Information
+We do not sell your personal information. We share information only as described below:
+- **Service providers:** The App sends your chat content and a user identifier to our AI service provider (Dify) to generate responses. This provider processes data on our behalf under its own privacy practices.
+- **Apple services:** We rely on Apple frameworks (e.g., Sign in with Apple, HealthKit, DeviceActivity, Notifications, Watch Connectivity). Data processed through these services is handled under Apple's policies and your device settings.
+- **Legal and safety:** We may disclose information if required by law or to protect the rights, safety, and security of users and the App.
 
-### Information Collected Automatically
+## Data Storage and Retention
+- **On-device storage:** Most data is stored locally on your device using Apple system storage (SwiftData, UserDefaults, and App Group storage).
+- **Apple Watch files:** Action recordings (audio and sensor files) are stored locally on the watch and transferred to your iPhone when you choose to upload them.
+- **Retention:** You can delete habits, recipes, or files in the App, or remove all data by uninstalling the App. AI service data retention is controlled by the provider.
 
-- **Location Data**: If you enable location-based habit reminders, we collect your location to trigger notifications when you arrive at or leave specified locations. Location data is processed on your device and not stored on our servers.
+## Your Choices and Controls
+- **Permissions:** You can enable or disable Location, Health, Motion, Microphone, and Screen Time permissions in iOS Settings at any time.
+- **Delete data:** You can delete specific habits, recipes, and recordings in the App. Uninstalling the App removes local data.
+- **Sign out:** You can sign out of Sign in with Apple in the App.
 
-- **Health and Fitness Data**: If you use Apple Watch features, we access HealthKit to start and manage workout sessions for action recording. This data remains on your device and in Apple's HealthKit framework.
+## Security
+We use reasonable safeguards to protect your information. However, no security measures are perfect, and we cannot guarantee absolute security.
 
-- **Screen Time Data**: If you enable screen time monitoring features, we use Apple's Screen Time API (Family Controls) to track app usage and enforce time limits you set. This data is processed locally on your device.
-
-- **Device Information**: We may collect device identifiers and technical information necessary for the App to function properly.
-
-## How We Use Your Information
-
-We use the information we collect to:
-
-- Provide, maintain, and improve the App's functionality
-- Send you habit reminders and notifications based on your configured triggers
-- Power AI-driven habit suggestions through our conversational assistant
-- Personalize your experience based on your preferences
-- Debug issues and improve app performance
-
-## Third-Party Services
-
-### AI Assistant (Dify)
-
-Our AI assistant, Pebbl, is powered by Dify's API. When you chat with Pebbl, your messages are sent to Dify's servers for processing. Dify processes your messages to generate responses and may retain conversation data according to their privacy practices. For more information, please review [Dify's Privacy Policy](https://dify.ai/privacy).
-
-### Apple Services
-
-We integrate with several Apple frameworks:
-- **Sign in with Apple**: For authentication
-- **HealthKit**: For workout session management (with your permission)
-- **Family Controls/Screen Time**: For app usage monitoring (with your permission)
-- **CoreLocation**: For location-based triggers (with your permission)
-
-These services are governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
-
-## Data Storage and Security
-
-- **Local Storage**: Most of your data (habits, executions, preferences) is stored locally on your device using Apple's SwiftData framework.
-- **No Cloud Sync**: We do not sync your habit data to external cloud servers.
-- **Encryption**: Data stored on your device benefits from iOS's built-in encryption when your device is locked.
-
-## Data Retention
-
-- **Local Data**: Data stored on your device remains until you delete it within the App or uninstall the App.
-- **Chat History**: Conversations with our AI assistant may be retained by our third-party AI provider according to their data retention policies.
-
-## Your Rights and Choices
-
-- **Access and Deletion**: You can view and delete your habits and data directly within the App's settings.
-- **Location Services**: You can enable or disable location access at any time through your device's Settings app.
-- **Health Data**: You can manage HealthKit permissions in your device's Settings > Privacy > Health.
-- **Screen Time**: You can manage Screen Time permissions in your device's Settings.
-- **Account Deletion**: You can sign out at any time, which removes your authentication credentials from the App.
+## International Users
+If you use the App outside the United States, your information may be processed in countries where our service providers operate.
 
 ## Children's Privacy
+The App is not directed to children under 13, and we do not knowingly collect personal information from children under 13.
 
-AutoHabits is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have collected information from a child under 13, please contact us so we can delete it.
-
-## Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date.
+## Changes to This Policy
+We may update this Privacy Policy from time to time. We will update the "Last Updated" date above and, when appropriate, provide additional notice in the App.
 
 ## Contact Us
-
-If you have any questions about this Privacy Policy or our data practices, please contact us at:
-
-**Email**: yingke.dev@gmail.com
-
-**Website**: https://github.com/pi-bbl
-
----
-
-## Summary of Data Practices
-
-| Data Type | Collected | Stored Locally | Shared with Third Parties |
-|-----------|-----------|----------------|---------------------------|
-| Apple ID (user identifier) | Yes | Yes | No |
-| Name | Optional | Yes | No |
-| Habits & Recipes | Yes | Yes | No |
-| Completion Records | Yes | Yes | No |
-| Chat Messages | Yes | Yes | Yes (Dify AI) |
-| Location | With permission | Temporarily | No |
-| Health/Workout Data | With permission | On device (HealthKit) | No |
-| Screen Time Data | With permission | On device | No |
-
----
-
-*This privacy policy is effective as of January 22, 2026.*
+If you have questions about this Privacy Policy, contact us at: derrick@pibbl.co
